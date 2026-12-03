@@ -1,3 +1,5 @@
+<img width="1200" height="675" alt="screenshot" src="https://github.com/user-attachments/assets/349c451b-4121-488f-8c79-ed46cd6caf5a" />
+
 # API Reliability Gateway
 
 A compact FastAPI demonstration of reliable webhook ingestion. It verifies HMAC-SHA256 signatures, stores events in SQLite, and prevents duplicate processing through an idempotency key (`event_id`).
